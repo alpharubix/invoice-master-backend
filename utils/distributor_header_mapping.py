@@ -1,0 +1,37 @@
+HEADER_MAPPING = {
+
+    "Anchor": "anchor",
+    "Data Received": "data_received",
+    "Enrollment Date": "enrollment_date",
+    "Distributor Code": "distributor_code",
+    "Distributor Name": "distributor_name",
+    "CFA Name":"cfa_name",
+    "Region": "region",
+    "Division": "division",
+    "City": "city",
+    "State": "state",
+    "Pincode": "pincode",
+    "Distribution Type":"distribution_type",
+    "Leap/Non Leap":"leap_non_leap",
+    "Email Id":"email",
+    "Mobile No":"mobile_number",
+    "Phone No":"phone_number",
+    "GST No":"gst_number",
+    "PAN Number":"pan_number",
+    
+    "Sales Month 1":"sales_month_1",
+    "Sales Month 2":"sales_month_2",
+    "Sales Month 3":"sales_month_3",
+    "Sales Month 4":"sales_month_4",
+    "Sales Month 5":"sales_month_5",
+    "Sales Month 6":"sales_month_6",
+    "Sales Month 7":"sales_month_7",
+    "Sales Month 8":"sales_month_8",
+    "Sales Month 9":"sales_month_9",
+    "Sales Month 9":"sales_month_9",
+    "Sales Month 10":"sales_month_10",
+    "Sales Month 11":"sales_month_12",
+    "GST Number": "gst_number",
+
+    "PAN Number": "pan_number"
+}
